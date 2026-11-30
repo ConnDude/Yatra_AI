@@ -14,7 +14,7 @@ with st.sidebar:
     st.title("🧭 Yatra AI")
     st.caption("Multi-Trip Planner & Expense Database")
 
-    default_key = st.secrets.get("GEMINI_API_KEY", "") if "GEMINI_API_KEY" in st.secrets else ""
+    default_key = st.secrets.get("GEMINI_API_KEY1", "") if "GEMINI_API_KEY1" in st.secrets else ""
     api_key = st.text_input("Gemini API Key", value=default_key, type="password", help="Get free key at aistudio.google.com")
 
     trips = get_all_trips()
