@@ -1,0 +1,6 @@
+streamlit==1.45.0
+google-genai==1.14.0
+pydantic==2.11.3
+pandas==2.2.3
+SQLAlchemy==2.0.40
+psycopg2-binary==2.9.10
